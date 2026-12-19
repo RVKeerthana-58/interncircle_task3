@@ -1,0 +1,4 @@
+# This project uses only Python's standard library
+# (csv, datetime, statistics, pathlib, unittest), so there are
+# no third-party packages to install.
+# The file is kept so the standard "pip install -r requirements.txt" step works.
